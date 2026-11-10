@@ -1,6 +1,6 @@
-# Report
+# Report Milestone 1
 
-**Team:** H&Z. **Members:** Hajar (Kaggle: elfadiliHajar, GitHub: elfdlH), Zineb (Kaggle: llkaszineb-Oufkir, GitHub: LLkaszineb-Oufkir).
+**Team:** H&Z. **Members:** EL FADILI Hajar (Kaggle: elfadiliHajar, GitHub: elfdlH), OUFKIR Zineb (Kaggle: llkaszineb-Oufkir, GitHub: LLkaszineb-Oufkir).
 **Final submission:** submission_m1_v3.csv, **public score: 0.54679**, private score: pending.
 
 ## 1. What we found in the data
