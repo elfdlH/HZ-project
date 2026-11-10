@@ -119,10 +119,3 @@ SUBMISSIONS.mkdir(exist_ok=True)
 out = SUBMISSIONS / "submission_m1_v3.csv"
 pd.DataFrame({"id": test["id"], TARGET: np.clip(pred_te, *CLIP)}).to_csv(out, index=False)
 print(f"\nwritten {out}  (check it: just check {out.relative_to(ROOT).as_posix()})")
-
-log = ROOT / "reports" / "experiments.csv"
-log.parent.mkdir(exist_ok=True)
-row = pd.DataFrame([{"date": date.today(), "name": NAME, "cv_logloss": round(cv, 4),
-                     "n_features": X.shape[1], "public_score": ""}])
-row.to_csv(log, mode="a", header=not log.exists(), index=False)
-print(f"logged in {log} (fill in public_score after submitting)")

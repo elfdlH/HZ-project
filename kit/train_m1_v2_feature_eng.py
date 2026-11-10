@@ -10,7 +10,7 @@ def prepare_features(df):
     df = df.copy()
     
     # 1. L'âge de la voiture
-    df["age"] = 2024 - df["reg_year"]
+    df["age"] = 2026 - df["reg_year"]
     
     # 2. Le prix par rapport au kilométrage (un prix bas pour un gros km est suspect)
     df["prix_par_km"] = df["price_mad"] / (df["km"] + 1)
