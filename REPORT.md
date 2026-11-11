@@ -29,9 +29,9 @@ We built several pipelines using **LightGBM**. Unlike the baseline LDA (which dr
 
 ## 4. How to reproduce the final submission
 From a fresh clone of the GitHub repository:
-1. Place the data files in the `data/` folder.
-2. Run the exact command: 
+1. Download the competition data into the `data/` folder by running: 
+   `just data`
+2. Run the exact command to train the final model and generate the predictions:
    `uv run python -m kit.train_m1_v3`
-3. The script generates the file `submissions/submission_m1_v3.csv`.
+3. The script automatically creates the file `submissions/submission_m1_v3.csv`, which can be uploaded to Kaggle.
 
-*Execution time: About 1 to 2 minutes on a standard CPU (no GPU needed).*
