@@ -24,7 +24,7 @@ We built several pipelines using **LightGBM**. Unlike the baseline LDA (which dr
 
 **What did not work (in one line each):**
 *   Manual feature engineering (v2) did not improve the score compared to the raw LightGBM (v1).
-*   The multimodal approach (Text + Image Stacking) was tested internally but discarded because it was too complex to explain in a 2-page report, with a minimal score gain compared to v3.
+*   The multimodal approach (Text + Image Stacking) was tested internally but discarded because it was too complex to explain.
 
 ## 3. Resources used
 *   **Scikit-learn** (Pipelines, cross-validation, OneHotEncoder) - https://scikit-learn.org/
