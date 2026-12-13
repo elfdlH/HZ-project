@@ -35,7 +35,6 @@ From a fresh clone of the GitHub repository:
    `uv run python -m kit.train_m1_v3`
 3. The script automatically creates the file `submissions/submission_m1_v3.csv`, which can be uploaded to Kaggle.
 
-
 # Report Milestone 2
 
 **Team:** H&Z. **Members:** EL FADILI Hajar (Kaggle: elfadiliHajar, GitHub: elfdlH), OUFKIR Zineb (Kaggle: llkaszineb-Oufkir, GitHub: LLkaszineb-Oufkir).
