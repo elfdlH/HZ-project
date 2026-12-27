@@ -81,3 +81,5 @@ From a fresh clone of the GitHub repository:
 3. Run the exact command to train the final model and generate the predictions:
    `uv run python -m kit.train_m2_v3`
 4. The script automatically creates the file `submissions/submission_m2_v3.csv`, which can be uploaded to Kaggle.
+
+Final report: see [FINAL_REPORT.md](FINAL_REPORT.md)
